@@ -19,6 +19,7 @@ public class login extends javax.swing.JFrame {
     /**
      * Creates new form login
      */
+    //hola noe
     public login() {
         initComponents();
     }
