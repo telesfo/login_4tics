@@ -101,7 +101,7 @@ public class login extends javax.swing.JFrame {
     String contraseña = pass.getText();
     conexion con = new conexion();
     Connection cn = con.conectar();
-    
+    //user y password
     String sql = "SELECT * FROM usuarios WHERE nombre=? AND password=?";
         try {
         
